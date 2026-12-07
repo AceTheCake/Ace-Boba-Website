@@ -1,0 +1,23 @@
+img {
+    width: 400px;
+    length: 300px;
+}
+body {
+    text-align: center;
+    font-family:'Courier New', Courier, monospace;
+    background-color:rgb(241, 154, 183);
+    color: rgb(53, 21, 21);
+
+}
+
+.cake-grid {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 20px;
+}
+
+.cake-grid img {
+    width: 400px;
+    height: 400px;
+    object-fit: cover;
+}
